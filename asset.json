@@ -1,0 +1,91 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
+  "schema": 1,
+  "name": "zipper",
+  "title": "Zipper",
+  "description": "An adjustable coil zipper for Blender, with working sliders, that can follow a curve.",
+  "version": "1.0.0",
+  "type": "model",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/zipper",
+  "tags": ["bag", "clothing", "coil", "fastener", "modern", "sewing", "zip"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "presets": [
+    {"id": "zipper-200", "name": "Zipper 200", "offer": {"kind": "node_group", "name": "Zipper"}, "settings": {"Sliders": 1}},
+    {
+      "id": "zipper-500-two-sliders",
+      "name": "Zipper 500 two sliders",
+      "offer": {"kind": "node_group", "name": "Zipper"},
+      "settings": {"Length": 0.5, "Slider 1": 0.45, "Slider 2": 0.55, "Seed": 2}
+    }
+  ],
+  "interface": {
+    "offers": [
+      {
+        "name": "Zipper",
+        "kind": "node_group",
+        "file": "Zipper.blend",
+        "settings": [
+          {
+            "name": "Length",
+            "type": "number",
+            "unit": "m",
+            "default": 0.2,
+            "min": 0.03,
+            "max": 5.0,
+            "description": "Not used when the object is a curve: the zip then follows it from end to end"
+          },
+          {
+            "name": "Tape width",
+            "type": "number",
+            "unit": "m",
+            "default": 0.03,
+            "min": 0.01,
+            "max": 0.08,
+            "description": "Both sides together"
+          },
+          {"name": "Coil width", "type": "number", "unit": "m", "default": 0.0062, "min": 0.003, "max": 0.012},
+          {
+            "name": "Pitch",
+            "type": "number",
+            "unit": "m",
+            "default": 0.00135,
+            "min": 0.0008,
+            "max": 0.004,
+            "description": "From one turn of the coil to the next"
+          },
+          {"name": "Sliders", "type": "integer", "default": 2, "min": 0, "max": 2},
+          {
+            "name": "Slider 1",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.12,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Where it is, from one end to the other"
+          },
+          {"name": "Slider 2", "type": "number", "unit": "factor", "default": 0.2, "min": 0.0, "max": 1.0},
+          {
+            "name": "Across",
+            "type": "vector",
+            "default": [0.0, 1.0, 0.0],
+            "description": "The direction the width lies in, when it follows a curve that doesn't say which way is up"
+          },
+          {"name": "Seed", "type": "integer", "default": 1, "min": 0, "max": 100000},
+          {"name": "Edge wear", "type": "number", "unit": "factor", "default": 0.3, "min": 0.0, "max": 1.0},
+          {
+            "name": "Detail",
+            "type": "choice",
+            "default": "Hero",
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          }
+        ],
+        "slots": ["Tape", "Coil", "Metal"],
+        "attributes": ["UVMap", "aim", "wear"]
+      },
+      {"name": "Zipper", "kind": "object", "file": "Zipper.blend"}
+    ]
+  }
+}
