@@ -78,5 +78,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.1:** rebuilt with the shared fix for flat faces at Background. This model looks the same as before
 - **1.1.0:** an **Open** setting that parts the two sides, off to start with. Each side can also follow its own edge. Everything else is the same
 - **1.0.0:** first version

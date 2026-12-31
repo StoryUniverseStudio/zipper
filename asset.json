@@ -4,7 +4,7 @@
   "name": "zipper",
   "title": "Zipper",
   "description": "An adjustable coil zipper for Blender, with working sliders, that can follow a curve.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/zipper",
