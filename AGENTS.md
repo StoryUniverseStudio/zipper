@@ -26,6 +26,7 @@ piece.update_tag()
 - **On a curve:** add the modifier to a curve object and it follows that. A `surface up` vector attribute on the curve says which way is up. Without one, **Across** sets the direction of the width.
 - **Material slots:** `Tape`, `Coil`, `Metal`. **UVs:** `UVMap`, in metres. **Attributes:** `wear`, on points, 0 to 1.
 - **Faces:** about 39,000 at Hero, 12,000 at Standard and 160 at Background. That is for 200 mm.
+- **Each half knows its side:** a `side` point attribute is -1 or 1. A node after this group can use it to move each half with its own edge of cloth, as [Backpack body](https://github.com/StoryUniverseStudio/backpack-body) does. The sliders have 0.
 - Units are metres.
 
 ## Known traps

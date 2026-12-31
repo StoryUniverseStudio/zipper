@@ -6,6 +6,7 @@ An adjustable coil zipper for Blender, with working sliders, that can follow a c
 
 - **A real coil:** every turn of the teeth, and a gap where it is open
 - **Up to two sliders,** with pulls, anywhere along it
+- **Opens:** the two sides part between the sliders
 - **Follows a curve:** put it round a bag, a jacket or a cushion
 - **Any length and width**
 - **Three detail levels:** for 4K close-ups, normal shots and backgrounds
@@ -28,6 +29,7 @@ It lies along X, with its origin in the middle. Made and tested in Blender 5.3. 
 | Coil width, Pitch | The size of the teeth |
 | Sliders | 0, 1 or 2 |
 | Slider 1, Slider 2 | Where they are, from one end to the other |
+| Open | How far the two sides part, between the sliders. With one slider, from it to the end |
 | Across | The direction the width lies in, on a curve that doesn't say which way is up |
 | Seed | Slightly different for each number |
 | Edge wear | Marks rubbed places, for materials that show wear |
@@ -76,4 +78,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** an **Open** setting that parts the two sides, off to start with. Each side can also follow its own edge. Everything else is the same
 - **1.0.0:** first version

@@ -4,7 +4,7 @@
   "name": "zipper",
   "title": "Zipper",
   "description": "An adjustable coil zipper for Blender, with working sliders, that can follow a curve.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/zipper",
@@ -67,6 +67,15 @@
           },
           {"name": "Slider 2", "type": "number", "unit": "factor", "default": 0.2, "min": 0.0, "max": 1.0},
           {
+            "name": "Open",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 0.5,
+            "description": "How far the two sides part, between the sliders. With one slider, from it to the end"
+          },
+          {
             "name": "Across",
             "type": "vector",
             "default": [0.0, 1.0, 0.0],
@@ -83,9 +92,10 @@
           }
         ],
         "slots": ["Tape", "Coil", "Metal"],
-        "attributes": ["UVMap", "aim", "wear"]
+        "attributes": ["UVMap", "aim", "side", "wear"]
       },
       {"name": "Zipper", "kind": "object", "file": "Zipper.blend"}
     ]
-  }
+  },
+  "movement": [{"offer": {"kind": "node_group", "name": "Zipper"}, "setting": "Open", "kind": "shape", "about": "The two sides part"}]
 }
